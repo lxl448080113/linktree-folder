@@ -103,7 +103,8 @@
   width: 20px;
   flex: 0 0 20px;
 }
-.linktree-row .linktree-caret {
+/* Keep tablet button padding from squeezing the disclosure SVG to zero width. */
+.linktree-panel .linktree-row .linktree-caret {
   padding: 0;
   color: var(--text-muted);
 }

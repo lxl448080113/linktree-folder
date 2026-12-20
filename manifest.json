@@ -1,7 +1,7 @@
 {
   "id": "linktree-folder",
   "name": "linktree folder",
-  "version": "1.1.0",
+  "version": "1.1.1",
   "minAppVersion": "1.12.7",
   "description": "将双链笔记组织成多上级知识树 / Organize linked notes into a multi-parent tree with drag-and-drop sorting.",
   "author": "lxl448080113",
